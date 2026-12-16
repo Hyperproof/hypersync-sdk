@@ -54,11 +54,10 @@ The Hyperproof CLI for Mac depends on the [.Net Runtime 10.0](https://dotnet.mic
 
 Once you have installed the .Net Runtime, you can use Homebrew to install, update and uninstall the Hyperproof CLI. If you don't have Homebrew available on your system, install [Homebrew](https://docs.brew.sh/Installation.html) before continuing.
 
-You can install the Hyperproof CLI on macOS by adding the Hyperproof tap, and then running the install command:
+You can install the Hyperproof CLI on macOS with this command, which adds the Hyperproof tap and installs from it:
 
 ```
-brew tap Hyperproof/hyperproof
-brew install hyperproof-cli
+brew install Hyperproof/hyperproof/hyperproof-cli
 ```
 
 If you have already installed an earlier version of the Hyperproof CLI, you can upgrade to the latest version with this command:
